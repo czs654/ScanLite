@@ -16,6 +16,20 @@
 - **三主页面**：扫描 / 文档 / 我的，统一底栏几何与平稳切换动画（v3.3）。
 - **隐私**：`AndroidManifest.xml` 仅申请相机权限，显式移除了 ML Kit / CameraX 合并进来的 `INTERNET` 与 `ACCESS_NETWORK_STATE`。
 
+## 界面展示
+
+### 三主页面（v3.3 真机）
+
+![轻扫 ScanLite 三主页面](docs/screenshots/01_overview_v33.png)
+
+### 扫描流程与默认增强
+
+![扫描流程与默认增强](docs/screenshots/02_workflow_v33.png)
+
+单张原图见 [`docs/screenshots/`](docs/screenshots/)：`home_v33.jpg`、`docs_v33.jpg`、`mine_v33.jpg`、`crop_v31.jpg`、`filters_v28.jpg`、`result_v28.jpg`、`enhance_before_after_v32.jpg`。
+
+> 说明：部分流程页取自 v2.8 / v3.1 真机验收，用于展示功能与交互；默认增强对比使用不含真实业务信息的合成核对样本。真机界面截图包含本机文档缩略图，仅作演示。
+
 ## 下载
 
 - 编译好的 **arm64-v8a** 安装包见本仓库 [Releases](../../releases)（v3.3 对应 `ScanLite-v3.3-arm64.apk`，使用 debug 签名，覆盖安装需与旧版同签名）。
