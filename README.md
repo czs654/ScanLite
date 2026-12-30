@@ -18,17 +18,17 @@
 
 ## 界面展示
 
-### 三主页面（模拟示意）
+### 三主页面（真实界面演示）
 
 ![轻扫 ScanLite 三主页面](docs/screenshots/01_overview_v33.png)
 
-### 扫描流程与默认增强（模拟示意）
+### 扫描流程与默认增强（真实界面演示）
 
 ![扫描流程与默认增强](docs/screenshots/02_workflow_v33.png)
 
-单张模拟页面见 [`docs/screenshots/`](docs/screenshots/)：`mock_home.png`、`mock_docs.png`、`mock_mine.png`、`mock_crop.png`、`mock_filters.png`、`mock_result.png`、`enhance_before_after_v32.jpg`。
+单张页面见 [`docs/screenshots/`](docs/screenshots/)：`real_home.jpg`、`real_docs.jpg`、`real_mine.jpg`、`real_crop.jpg`、`real_filter.jpg`、`real_result.jpg`、`enhance_before_after_v32.jpg`。
 
-> 说明：以上所有界面与文档样张均为代码绘制的**合成模拟图**，不含真机实拍照片、真实文档或任何业务数据；仅用于展示界面结构与功能交互，实际视觉效果以安装包运行为准。
+> 说明：以上为**真机 App 的真实界面演示**（布局、按钮、裁切框、滤镜条均为实际运行画面），仅将界面中出现的实拍文档照片、标题与状态栏时间替换为**合成示例图片**，因此不含真实文档或业务数据。
 
 ## 下载
 
