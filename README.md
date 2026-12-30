@@ -18,17 +18,17 @@
 
 ## 界面展示
 
-### 三主页面（v3.3 真机）
+### 三主页面（模拟示意）
 
 ![轻扫 ScanLite 三主页面](docs/screenshots/01_overview_v33.png)
 
-### 扫描流程与默认增强
+### 扫描流程与默认增强（模拟示意）
 
 ![扫描流程与默认增强](docs/screenshots/02_workflow_v33.png)
 
-单张原图见 [`docs/screenshots/`](docs/screenshots/)：`home_v33.jpg`、`docs_v33.jpg`、`mine_v33.jpg`、`crop_v31.jpg`、`filters_v28.jpg`、`result_v28.jpg`、`enhance_before_after_v32.jpg`。
+单张模拟页面见 [`docs/screenshots/`](docs/screenshots/)：`mock_home.png`、`mock_docs.png`、`mock_mine.png`、`mock_crop.png`、`mock_filters.png`、`mock_result.png`、`enhance_before_after_v32.jpg`。
 
-> 说明：部分流程页取自 v2.8 / v3.1 真机验收，用于展示功能与交互；默认增强对比使用不含真实业务信息的合成核对样本。真机界面截图包含本机文档缩略图，仅作演示。
+> 说明：以上所有界面与文档样张均为代码绘制的**合成模拟图**，不含真机实拍照片、真实文档或任何业务数据；仅用于展示界面结构与功能交互，实际视觉效果以安装包运行为准。
 
 ## 下载
 
