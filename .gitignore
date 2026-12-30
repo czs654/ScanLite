@@ -1,0 +1,34 @@
+# Local Android SDK path (contains machine-specific absolute paths)
+local.properties
+
+# Gradle caches & build outputs
+.gradle/
+build/
+app/build/
+*.hprof
+
+# Signing secrets / local keystores
+*.jks
+*.keystore
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large local-only artifacts: distribution APKs go to GitHub Releases, not Git history
+*.apk
+*.aab
+*.ap_
+
+# Private workbench data (never publish)
+对话记录/
+_quark_test/
+_quark_trace/
+_quark_trace_data/
+参考_夸克APK/
+基准/

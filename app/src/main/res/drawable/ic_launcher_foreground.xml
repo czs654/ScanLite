@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 暖纸文档 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,30 h30 a6,6 0 0 1 6,6 v36 a6,6 0 0 1 -6,6 h-30 a6,6 0 0 1 -6,-6 v-36 a6,6 0 0 1 6,-6 z" />
+    <!-- 深墨文字行 -->
+    <path
+        android:fillColor="#24211E"
+        android:pathData="M42,44 h22 v3.2 h-22 z M42,52 h22 v3.2 h-22 z M42,60 h14 v3.2 h-14 z" />
+    <!-- 赤陶点缀 -->
+    <path
+        android:fillColor="#C96A4B"
+        android:pathData="M42,68 h10 v3.2 h-10 z" />
+    <!-- 取景框四角（深墨细线 + 赤陶角） -->
+    <path
+        android:strokeColor="#24211E"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M29,42 v-10 a4,4 0 0 1 4,-4 h10 M83,42 v-10 a4,4 0 0 0 -4,-4 h-10" />
+    <path
+        android:strokeColor="#C96A4B"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M29,66 v10 a4,4 0 0 0 4,4 h10 M83,66 v10 a4,4 0 0 1 -4,4 h-10" />
+</vector>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">轻扫</string>
+    <string name="scan_hint">把文档放进画面，自动识别四角</string>
+    <string name="shutter">拍照</string>
+    <string name="flash">闪光灯</string>
+    <string name="gallery">相册</string>
+    <string name="pages">页面</string>
+    <string name="license_title">使用说明与开源许可</string>
+    <string name="license_short">\n\n—— 开源与许可 ——\n本软件依据 GNU GPL v3（GPL-3.0）开放全部对应源码，可自由复制、修改与再分发，不提供任何担保。文档检测中的分割模型基于 FairScan（作者 Pierre-Yves Nicolas，GPL-3.0）的预训练权重于 2026-12-28 微调而来，已作修改标注。完整对应源码（含构建与微调脚本）见本软件发布页给出的 GitHub 仓库，可免费获取。</string>
+    <string name="license_view_full">查看 GPL-3.0 全文</string>
+</resources>

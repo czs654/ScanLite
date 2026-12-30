@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v3.3：窗口切换保持完全不透明，避免半透明边缘露出桌面造成「边框闪烁」 -->
+<translate xmlns:android="http://schemas.android.com/apk/res/android"
+    android:fromXDelta="10%" android:toXDelta="0"
+    android:duration="200"
+    android:interpolator="@android:interpolator/decelerate_quad" />
